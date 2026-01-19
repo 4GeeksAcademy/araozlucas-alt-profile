@@ -34,7 +34,9 @@ function render(variables = {}) {
             ${cover}
           <img src="${variables.avatarURL}" class="photo" />
           <h1>Lucy Boilett</h1>
-          <h2>Web Developer</h2>
+          ${variables.role == null}<h2>${
+    variables.role
+  } = null Web Developer else</h2>
           <h3>Miami, USA</h3>
           <ul class="position-right">
             <li><a href="https://twitter.com/4geeksacademy"><i class="fab fa-twitter"></i></a></li>
